@@ -1,0 +1,326 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.hero{
+    height: 100vh;
+    background: url(https://www.get-licensed.co.uk/get-daily/wp-content/uploads/2019/08/apps.55787.9007199266246365.687a10a8-4c4a-4a47-8ec5-a95f70d8852d.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    /* opacity: 0.4; */
+    display: flex;
+    width: 100%;
+    
+    
+}
+.background{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items:center ;
+    justify-content: center;
+    height: 100vh;    
+    
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 8px ;
+    height: 80px;
+    /* background-color: black; */
+    
+}
+img{
+    height: 90px;
+    width: 120px;
+    display: flex;
+    align-items: center;
+   
+}
+ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+}
+li select{
+    background-color: transparent;
+    color: white;
+    padding: 5px;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+}
+li select option{
+    color: black;
+}
+li button{
+    height: 40px;
+    width: 80px;
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    color: white;
+    
+    /* gap: 20px; */
+    font-size: 30px;
+}
+
+.hero input{
+    background-color:transparent ;
+    color: white;
+    padding: 10px;
+}
+.hero button{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    width: 120px;
+    font-size: 16px;
+    border: 1px solid transparent;
+    /* border-radius: 10px; */
+
+}
+.email{
+    display: flex;
+    gap: 20px;
+
+}
+#mail{
+    background-color: rgb(77, 72, 72);
+    border: 2px solid black;
+    width: 400px;
+    padding: 20px;
+    border-radius: 5%;
+}
+
+/* trending */
+
+.trending{
+    display: flex;
+    flex-direction: column;
+    overflow-x: auto;
+     scroll-behavior: smooth;
+}
+.trending_box{
+    display: flex;
+    gap: 50px;
+    padding: 5%;
+    width: 160%;
+}
+.trending h2{
+    padding-top: 40px;
+    padding-left: 40px;
+    font-size: 2rem;
+    
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border: 2px solid black;
+    height: 300px;
+    width: 100vh; 
+    border-radius: 20px;
+    background-color: aquamarine;
+   
+    
+}
+.box h2{
+    position: absolute;
+    font-size: 8rem;
+    bottom: -20px;
+    left: -70px;
+}
+.box1{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG6E23aaLvMp5LzphgI7R2fqURQRj22T0CIQ&s);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+.box2{
+    background-image: url(https://m.media-amazon.com/images/M/MV5BMTUxZjgwNTItMjQ5Yy00NGU4LTlhMGYtY2ZiN2Y2ZmQ1MTRiXkEyXkFqcGc@._V1_.jpg);
+        background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.box3{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO55ECsj5OQHht3WGLzHRsWLno9LagZ6a_Kw&s);
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box4{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBVjx5TbRoFpN4EL5YwEgENn2vc32tzWHziQ&s);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box5{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmAFaO9DtM-pZ_vnYcp4YSG8iChWWfIxt4xw&s);
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box1{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG6E23aaLvMp5LzphgI7R2fqURQRj22T0CIQ&s);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+}
+.box2{
+    background-image: url(https://m.media-amazon.com/images/M/MV5BMTUxZjgwNTItMjQ5Yy00NGU4LTlhMGYtY2ZiN2Y2ZmQ1MTRiXkEyXkFqcGc@._V1_.jpg);
+        background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.box3{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO55ECsj5OQHht3WGLzHRsWLno9LagZ6a_Kw&s);
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box4{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBVjx5TbRoFpN4EL5YwEgENn2vc32tzWHziQ&s);
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box5{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmAFaO9DtM-pZ_vnYcp4YSG8iChWWfIxt4xw&s);
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* more reasons */
+.more_reasons{
+     padding-top: 40px;
+    padding-left: 40px;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+@media screen and (max-width: 500px) {
+    .reason_box{
+        flex-direction: column;
+    }
+}
+
+
+#more{
+     padding-top: 40px;
+    padding-left: 40px;
+    font-size: 2rem;
+}
+.reason_box{
+    display: flex;
+    gap: 50px;
+    padding: 50px;
+}
+.reason_sub{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border: 2px solid black;
+    height: 300px;
+    width: 80%;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color:#1d182e;
+}
+
+.reason_sub  h2{
+    font-size: 20px;
+}
+.reason_sub p{
+    font-size: 20px;
+}
+img{
+    margin-left: 100px;
+}
+/* frequently */
+.frequently{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.frequently h2{
+     padding-top: 40px;
+    padding-left: 40px;
+    font-size: 2rem;
+    
+}
+.frequently ul{
+    display: flex;
+    flex-direction: column;
+}
+.frequently li{
+    border: 2px solid gray;
+    font-size: 25px;
+    padding: 10px;
+    width: 90%;
+    background-color:rgb(65,65,65);
+}
+
+
+
+.frequently li:hover{
+    background-color: rgb(112, 112, 112);
+}
+
+
+
+
+/* bottom */
+.bottom{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 180px;
+}
+.email button{
+     height: 52px;
+    width: 200px;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    font-size: 20px;
+}
+.email input{
+    background-color: rgb(18, 16, 17);
+}

@@ -1,0 +1,133 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background: #f5f7fa;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  position: relative;
+  z-index:1;
+}
+
+nav h1 {
+  color: #2c7be5;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #2c7be5;
+}
+
+/* HERO */
+.hero{
+  background-image: url("/image/bg1.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 100vh;
+}
+
+.hero h1{
+  position: absolute;
+  color: white;
+  font-size: 60px;
+  top:40% ;
+  left: 10%;
+  padding: 10px; 
+}
+
+.hero h1:hover {
+  /* background-color: black; */
+  color:black ;
+}
+
+/* PLACES */
+.places {
+  padding: 40px;
+  text-align: center;
+}
+
+.places h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.places p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* TEXT OVER IMAGE */
+.card::after {
+  content: "Explore";
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2c7be5;
+  color: white;
+  margin-top: 40px;
+}
+
